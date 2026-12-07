@@ -94,13 +94,13 @@ Across all 10 of my repositories (2 public, 8 private), by lines of code on GitH
 | Language | Share | |
 | --- | ---: | --- |
 | Dart | 40% | `████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| TypeScript | 27% | `█████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| TypeScript | 27% | `██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | JavaScript | 19% | `██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | CSS | 11% | `█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | PLpgSQL | 1% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | Other | 2% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 
-<sub>Updated automatically on 30 Nov 2026. Private repositories are included, which the usual stats cards can't do.</sub>
+<sub>Updated automatically on 7 Dec 2026. Private repositories are included, which the usual stats cards can't do.</sub>
 <!--LANGS:END-->
 
 ---
