@@ -89,18 +89,18 @@ Most of my recent work is in private repositories. Here is what I've implemented
 ## 📊 GitHub stats
 
 <!--LANGS:START-->
-Across all 10 of my repositories (2 public, 8 private), by lines of code on GitHub:
+Across all 11 of my repositories (2 public, 9 private), by lines of code on GitHub:
 
 | Language | Share | |
 | --- | ---: | --- |
-| Dart | 40% | `████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| TypeScript | 27% | `██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| JavaScript | 19% | `██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| CSS | 11% | `█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| PLpgSQL | 1% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| Other | 2% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| TypeScript | 36% | `██████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| Dart | 33% | `████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| JavaScript | 16% | `████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| CSS | 10% | `█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| Python | 3% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| Other | 3% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 
-<sub>Updated automatically on 7 Dec 2026. Private repositories are included, which the usual stats cards can't do.</sub>
+<sub>Updated automatically on 14 Dec 2026. Private repositories are included, which the usual stats cards can't do.</sub>
 <!--LANGS:END-->
 
 ---
